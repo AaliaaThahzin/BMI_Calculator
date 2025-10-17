@@ -1,0 +1,39 @@
+body {
+    background: #f0f4f8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.container {
+    width: 300px;
+    margin: auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.underweight { background-color: #fdd835; }
+.normal { background-color: #66bb6a; }
+.overweight { background-color: #ffa726; }
+.obese { background-color: #ef5350; }
